@@ -1,0 +1,56 @@
+{
+  "task_type": "regression",
+  "target": "Math_Grade_Encoded",
+  "n_samples": 3002,
+  "n_features": 177,
+  "metric": "r2",
+  "models": [
+    {
+      "model": "LinearRegression",
+      "cv_mean": 0.9999999998154175,
+      "cv_std": 3.6699014389463794e-10,
+      "test_r2": 1.0,
+      "test_rmse": 4.668598297876435e-15
+    },
+    {
+      "model": "LassoRegression",
+      "cv_mean": 0.9983394579112421,
+      "cv_std": 2.863225484931782e-05,
+      "test_r2": 0.9983499569495277,
+      "test_rmse": 0.05027689094682993
+    },
+    {
+      "model": "RandomForest",
+      "cv_mean": 1.0,
+      "cv_std": 0.0,
+      "test_r2": 1.0,
+      "test_rmse": 0.0
+    },
+    {
+      "model": "DecisionTree",
+      "cv_mean": 1.0,
+      "cv_std": 0.0,
+      "test_r2": 1.0,
+      "test_rmse": 0.0
+    },
+    {
+      "model": "SVM",
+      "cv_mean": 0.8144000455793934,
+      "cv_std": 0.005261703736335623,
+      "test_r2": 0.8791795187326757,
+      "test_rmse": 0.4302204564216312
+    },
+    {
+      "model": "XGBoost",
+      "cv_mean": 0.9999289274215698,
+      "cv_std": 2.7186007148522358e-05,
+      "test_r2": 0.9999720454216003,
+      "test_rmse": 0.00654547429346644
+    }
+  ],
+  "best_model": {
+    "name": "LinearRegression",
+    "test_score": 1.0
+  },
+  "top_features": []
+}

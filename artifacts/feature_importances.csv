@@ -1,0 +1,283 @@
+feature,importance
+How.much.do.you.like.mathematics.as.a.subject.0.10,0.027272703691207826
+How.confident.are.you.in.your.ability.to.solve.mathematics.problems.0.10,0.022527699385890634
+To.what.extent.do.you.believe.mathematics.will.help.you.in.your.future.career.or.life.0.10,0.01737187934442173
+Sleeping.hours.computed,0.01702040828661304
+Father.age.years,0.016778287466338804
+How.many.mathematics.tests.quizzes.or.short.tests.did.you.take.in.Form.II.semester.excluding.national.exams,0.016597106773362603
+On.a.scale.of.0.to.10.how.much.more.difficult.do.you.think.mathematics.is.compared.to.your.other.subjects.0.10,0.016530625666886425
+On.a.scale.of.0.to.10.my.parents.encourage.me.to.pursue.mathematics.because.they.see.it.as.valuable.for.my.future,0.01627914834409608
+How.important.is.mathematics.for.achieving.your.academic.goals.0.10,0.015916928929004922
+On.a.scale.of.0.to.10.Some.in.my.community.believe.that.mathematics.is.complex.subject.How.much.do.you.agree,0.01583532874232217
+How.many.people.live.in.your.household.including.yourself.persons,0.0153505278442402
+I.On.a.scale.of.0.to.10.in.my.society.mathematics.is.considered.a.subject.for.naturally.gifted.people.not.for.everyone.How.much.do.you.agree,0.01491767819277258
+Mother.age.years,0.01462097347659315
+On.a.scale.of.0.to.10.how.closely.did.the.Form.Two.national.examination.reflect.the.topics.actually.covered.in.class.0.10,0.014616848507652581
+On.scale.of.0.to.10.how.quiet.and.comfortable.is.your.usual.study.space.at.home,0.014616766154294107
+Approximately.how.much.time.minutes.does.it.take.you.to.travel.one.way.to.school,0.01454561226367718
+Overall.how.satisfied.are.you.with.the.teaching.practices.in.your.mathematics.class.0.10,0.01449957190080091
+On.average.how.many.hours.per.day.do.you.spend.studying.mathematics.after.regular.class.time,0.013959888943214782
+On.a.scale.of.0.to.10.to.what.extent.did.your.class.cover.the.entire.Form.II.mathematics.syllabus.last.year,0.012653146412012064
+On.a.scale.of.0.to.10.how.clearly.does.your.mathematics.teacher.explain.new.concepts,0.012479347781615161
+On.a.scale.of.0.to.10.how.often.did.your.teacher.use.additional.materials.e.g.past.exam.papers.reference.books.websites.beyond.the.official.syllabus.0.10,0.012423817561938456
+If.yes.do.you.have.accesses.to.library.hours.for.studying.or.acquiring.books,0.012412163849043745
+On.a.scale.of.0.to.10.how.much.does.your.teacher.encourage.you.to.ask.questions.or.share.ideas.in.class.0.10,0.012160175606334676
+Which.subject.group.do.you.prefer.most_Science subjects,0.012012636812500662
+How.well.does.your.teacher.adjust.explanations.or.examples.to.different.student.ability.levels.0.10,0.01182232316346961
+Which.subject.group.do.you.prefer.most_Arts and Humanities,0.011654044785656166
+On.a.scale.of.0.to.10.how.promptly.do.you.receive.feedback.on.your.practice.work,0.011340521012765913
+How.old.are.you.years,0.010757396769359807
+On.a.scale.of.0.to.10.how.available.is.your.teacher.for.extra.help.outside.of.class.time.e.g.before.after.school.0.10,0.010741898518188096
+Hours.studying.homework.outside.class.hours,0.010091147221600934
+On.a.scale.of.0.to.10.how.often.does.your.teacher.assign.regular.in.class.exercises.or.worksheets.for.practice,0.009748059326737318
+On.a.scale.of.0.to.10.how.sufficient.is.the.supply.of.mathematics.textbooks.for.students.in.your.school,0.009594817596518625
+Hours.for.after.class.activities.cleanness.and.others,0.008868083912147768
+Hours.leisure.social.time.TV.sports.friends,0.008583715709213463
+Hours.spent.on.household.chores.cooking.cleaning.caring.for.siblings.family.business.or.farming,0.008562785023655985
+Hours.studying.homework.outside.class.hours.1,0.008062307849924911
+Hours.leisure.social.time,0.007810918970338726
+Which.materials.do.you.have.at.home.to.support.your.studying.Select.all.that.apply.A.clock.or.timer,0.006227808307046732
+What.is.the.highest.level.of.education.of.the.person.s.you.live.with.select.highest_Bachelor�?�?s degree or higher,0.006188016212543507
+Father.Occupation.Category_Public Sector Employee,0.006008514164476817
+Do.you.live.at.school.boarding.at.home.or.in.a.rented.room.near.school_Boarding at school,0.005956906143060312
+Which.of.the.following.are.available.in.your.household.Select.all.that.apply.Car,0.005480666385250983
+Which.of.the.following.are.available.in.your.household.Select.all.that.apply.Refrigerator,0.0054053057650172605
+Which.of.the.following.are.available.in.your.household.Select.all.that.apply.Shared.toilet.or.latrine,0.005347539342746528
+Do.you.live.at.school.boarding.at.home.or.in.a.rented.room.near.school_Living at home,0.005230852413766414
+Cooking.energy.source.Select.all.that.apply.Firewood,0.005145792974500126
+On.average.how.many.hours.per.day.do.you.spend.studying.mathematics.after.regular.class.time.1,0.005072928445817085
+"Do.you.receive.financial.support.for.your.school.needs.on.time_Yes, but sometimes delayed",0.004996980107298058
+Which.of.the.following.are.available.in.your.household.Select.all.that.apply.Motorcycle,0.004972961432172662
+Where.do.you.usually.get.your.meals.during.school.days_Buying from outside food vendors,0.004861395831769599
+Mother.occupation.category_Entrepreneur,0.004847341095209828
+Who.provides.financial.support.for.your.schooling.needs.fees.uniform.materials_Both parents jointly,0.004719112843646786
+Which.of.the.following.are.available.in.your.household.Select.all.that.apply.Indoor.cooking.area,0.004713645572815858
+Do.you.have.a.preference.for.the.gender.of.your.mathematics.teacher_Male teacher preferred,0.0046210739643586666
+Does.your.study.space.have.a.table.or.desk_No,0.004605238827519259
+Does.your.study.space.have.a.table.or.desk_Yes,0.004600140798810596
+Who.do.you.currently.live.with_Mother only,0.004572916680072654
+What.is.your.gender_Male,0.004543682440008083
+Boarding.status_Has boarding facilities,0.004536566006106597
+Do.you.have.a.preference.for.the.gender.of.your.mathematics.teacher_No preference,0.004453718135186369
+"In.the.past.school.term.did.you.ever.skip.a.meal.because.there.was.not.enough.food.at.home_No, never",0.004395286414350583
+Where.do.you.usually.get.your.meals.during.school.days_School meals,0.004366765755626762
+How.many.meals.do.you.usually.eat.per.day.during.school.days_Three meals,0.004362439545358926
+Father.Occupation.Category_Private Sector Employee,0.004343731328151917
+How.many.meals.do.you.usually.eat.per.day.during.school.days_Two meals,0.004321955948527877
+"Do.you.usually.take.breakfast.before.coming.to.school_Yes, every day",0.0043135995614688016
+"Do.you.usually.take.breakfast.before.coming.to.school_No, I never eat breakfast",0.004262958850855286
+Cooking.energy.source.Select.all.that.apply.Gas,0.004198681212806425
+"Do.you.receive.financial.support.for.your.school.needs.on.time_Yes, always on time",0.004190425601645517
+Is.your.school.a.boys.school.girls.school.or.mixed_Mixed (co-educational),0.004185668970090138
+"Do.you.have.a.specific.place.or.room.at.home.where.you.usually.study.or.do.your.homework_No, I do not have a specific study area",0.0041691733438994375
+Which.materials.do.you.have.at.home.to.support.your.studying.Select.all.that.apply.Reference.books.or.past.papers,0.004157020516714489
+What.is.your.gender_Female,0.004139458287426452
+Does.your.school.have.a.library.accessible.to.students_No,0.004136476489444505
+Which.materials.do.you.have.at.home.to.support.your.studying.Select.all.that.apply.Mathematical.set,0.0040675631828437685
+Location_Urban,0.004064083961122868
+Location_Rural,0.004036504749432711
+Boarding.status_Day school only,0.004011039589160862
+Who.do.you.currently.live.with_Both parents,0.004002910638289395
+Who.holds.this.highest.level.of.education_Father,0.003988835706818527
+"Do.you.have.a.specific.place.or.room.at.home.where.you.usually.study.or.do.your.homework_Yes, I have a dedicated space (e.g., corner of a room)",0.003964940408423654
+Father.education.level_Primary school,0.003955344877516489
+Which.of.the.following.are.available.in.your.household.Select.all.that.apply.Smart.phone,0.0039398512187732255
+Which.of.the.following.are.available.in.your.household.Select.all.that.apply.Television,0.003933896077894504
+Who.holds.this.highest.level.of.education_Sibling,0.003932731601068258
+Father.Occupation.Category_Small Business,0.0038860442781800445
+Mother.education.level_Secondary school,0.0038584523819664494
+Geographical.zone_Northern zone,0.003852704619740047
+Do.you.have.your.own.desk.and.chair.in.class_Yes,0.003835615894069726
+Which.of.the.following.are.available.in.your.household.Select.all.that.apply.Bicycle,0.0038352817056759576
+Father.Occupation.Category_Entrepreneur,0.003823708037154616
+Mother.occupation.category_Unemployed,0.0038102267659535925
+How.many.meals.do.you.usually.eat.per.day.during.school.days_One meal,0.0037956982057135483
+Which.teaching.methods.does.your.mathematics.teacher.regularly.use.Teacher.use.student.presentations.or.board.work.having.you.or.classmates.demonstrate.solutions,0.00363532836630517
+Which.of.the.following.are.available.in.your.household.Select.all.that.apply.Tap.water.inside.house.or.compound,0.0036223010900536643
+Does.your.school.have.a.library.accessible.to.students_Yes,0.003588818519324928
+Mother.education.level_Primary school,0.003564511271428234
+Which.subject.group.do.you.prefer.most_Business and Commercial,0.003531809205866784
+Guardian.age.years,0.0035123219901992773
+Who.holds.this.highest.level.of.education_Mother,0.003482240814278236
+Father.education.level_Secondary school,0.0034170608840976683
+Who.provides.financial.support.for.your.schooling.needs.fees.uniform.materials_Mother,0.003397139229389615
+Which.materials.do.you.have.at.home.to.support.your.studying.Select.all.that.apply.Mathematics.textbooks,0.003363239142787784
+Geographical.zone_Central zone,0.003353459546911362
+Do.you.have.your.own.desk.and.chair.in.class_No,0.003349237385135105
+Which.of.the.following.are.available.in.your.household.Select.all.that.apply.Iron.sheet.paa.la.bati,0.0032971567709439184
+What.is.the.highest.level.of.education.of.the.person.s.you.live.with.select.highest_Secondary school,0.0032859932387484477
+Is.your.school.a.boys.school.girls.school.or.mixed_Boys school,0.0032788134182721376
+Region_Arusha,0.003245330502285443
+Mother.occupation.category_Private Sector Employee,0.003227545257234951
+Boarding.status_Both,0.0032036548298521508
+Which.of.the.following.are.available.in.your.household.Select.all.that.apply.Radio,0.0031983153004779305
+What.is.the.highest.level.of.education.of.the.person.s.you.live.with.select.highest_Certificate/Diploma,0.0031891110096936783
+Cooking.energy.source.Select.all.that.apply.Charcoal,0.003167591411639323
+Mother.occupation.category_Small Business,0.003138044897472819
+Which.of.the.following.are.available.in.your.household.Select.all.that.apply.Cemented.floor.Tiled.floor,0.0030814297529742347
+Which.materials.do.you.have.at.home.to.support.your.studying.Select.all.that.apply.Pens.pencils,0.0030635594627838793
+Do.live.with.a.gurdian_No,0.003059534276995161
+Does.your.study.space.have.enough.lighting.for.reading.and.writing_Yes,0.003045603366364314
+"Do.you.have.a.specific.place.or.room.at.home.where.you.usually.study.or.do.your.homework_Yes, I have a separate room for studying",0.0029637352020736923
+Which.mode.of.transport.do.you.often.use.to.get.to.school.Select.one_Walk,0.002874187165970123
+In.the.past.school.term.did.you.ever.skip.a.meal.because.there.was.not.enough.food.at.home_Rarely,0.0028152367138484474
+Region_Dodoma,0.0028091917458261703
+What.is.the.highest.level.of.education.of.the.person.s.you.live.with.select.highest_Primary school,0.002790511758296435
+Father.education.level_Bachelor�?�?s degree or higher,0.002779560070709235
+Do.live.with.a.gurdian_Yes,0.0027657418356069607
+District_Arusha DC,0.002764403900789545
+Who.do.you.currently.live.with_Guardian (not biological parent),0.0027294984591600827
+Do.you.have.a.preference.for.the.gender.of.your.mathematics.teacher_Female teacher preferred,0.002729305581867659
+Mother.occupation.category_Public Sector Employee,0.0027197876100340376
+Mother.education.level_Bachelor�?�?s degree or higher,0.002623421838047191
+Mother.education.level_Don�?�?t know,0.0026008259655902156
+District_Meru DC,0.002582543456660742
+Father.education.level_Certificate/Diploma,0.0025697664014988223
+Which.of.the.following.are.available.in.your.household.Select.all.that.apply.Electricity.national.grid.or.solar,0.0025517485302822386
+Who.provides.financial.support.for.your.schooling.needs.fees.uniform.materials_Father,0.0024692016253808563
+Does.your.study.space.have.enough.lighting.for.reading.and.writing_No,0.002445233664516162
+Which.teaching.methods.does.your.mathematics.teacher.regularly.use.Mathematical.games.or.puzzles,0.0022766182093581382
+Who.provides.financial.support.for.your.schooling.needs.fees.uniform.materials_Guardian,0.002243914899660831
+Name.of.school_ILBORU,0.0022345986118446305
+Which.teaching.methods.does.your.mathematics.teacher.regularly.use.Traditional.lecture.teacher.talks.students.listen,0.0022238424636969395
+Who.holds.this.highest.level.of.education_Both parents,0.0021936999950503046
+"In.the.past.school.term.did.you.ever.skip.a.meal.because.there.was.not.enough.food.at.home_Yes, sometimes",0.002181919469564292
+Which.teaching.methods.does.your.mathematics.teacher.regularly.use.Group.work.or.peer.instruction,0.00211527758414601
+Where.do.you.usually.get.your.meals.during.school.days_Home,0.0020996946423269855
+Region_Mwanza,0.002080147461329284
+Who.do.you.currently.live.with_Father only,0.002041812066054258
+Which.mode.of.transport.do.you.often.use.to.get.to.school.Select.one_Public minibus (Daladala),0.0020169633470184037
+Where.do.you.usually.get.your.meals.during.school.days_I don�?�?t eat during school hours,0.0020109599981007185
+Region_Mbeya,0.0019844693710638103
+"Do.you.usually.take.breakfast.before.coming.to.school_Yes, but not every day",0.001955045992709986
+District_Dodoma City,0.0019147352012892733
+Geographical.zone_Southern Highlands zone,0.0018943932541073552
+Who.holds.this.highest.level.of.education_Guardian,0.0018842919735961676
+Which.teaching.methods.does.your.mathematics.teacher.regularly.use.Hands.on.activities.or.manipulatives.models.objects,0.0018719404384742388
+Geographical.zone_Lake zone,0.0018500478640823543
+Mother.education.level_No formal education,0.0018252340081825501
+District_Arusha CC,0.0018037168157058203
+Name.of.school_NGORIKA,0.0017935650382144034
+Who.holds.this.highest.level.of.education_Not applicable,0.001790426500435871
+Guardian.education_Primary school,0.0017458244726995646
+District_Chamwino,0.001741104338955475
+Mother.education.level_Certificate/Diploma,0.0016688349660595883
+Which.teaching.methods.does.your.mathematics.teacher.regularly.use.Multimedia.presentations.slides.videos,0.0016454710601436474
+Do.you.usually.take.breakfast.before.coming.to.school_Rarely,0.0016382005790418778
+Which.materials.do.you.have.at.home.to.support.your.studying.Select.all.that.apply.Internet.access.or.data.for.learning,0.0016059734431309281
+Cooking.energy.source.Select.all.that.apply.Electricity,0.001553706475793493
+Geographical.zone_Coastal zone,0.001486218233386977
+Is.your.school.a.boys.school.girls.school.or.mixed_Girls school,0.0014650541986363733
+Name.of.school_BUIGIRI,0.001450261571050548
+Who.provides.financial.support.for.your.schooling.needs.fees.uniform.materials_Sibling,0.0013701100810415176
+"In.the.past.school.term.did.you.ever.skip.a.meal.because.there.was.not.enough.food.at.home_Yes, often",0.0012896336664753381
+District_Mbeya City,0.001278075830472941
+Did.your.mathematics.teacher.provide.a.written.course.outline.syllabus.at.the.start.of.the.academic.year_No,0.0012400862303938805
+Did.your.mathematics.teacher.provide.a.written.course.outline.syllabus.at.the.start.of.the.academic.year_Yes,0.0011902662206205574
+Name.of.school_OLDONYOSAMBU,0.0011859921816161452
+Which.mode.of.transport.do.you.often.use.to.get.to.school.Select.one_Bicycle,0.001171167819672372
+Who.do.you.currently.live.with_Grandparents,0.001169940062876903
+Father.education.level_Don�?�?t know,0.0011630778711823851
+District_Mwanza CC,0.0011079618953490412
+Do.you.receive.financial.support.for.your.school.needs.on.time_Rarely on time,0.0011065048182169422
+Father.Occupation.Category_Unemployed,0.0010641324271216672
+Name.of.school_KIKWE,0.0010555580432068175
+Name.of.school_MSALATO,0.001042828163356213
+Region_Dar-es-Salaam,0.001032296254111232
+Name.of.school_MAKOLE,0.0010161134718741415
+How.many.meals.do.you.usually.eat.per.day.during.school.days_More than three meals,0.0009900472033547174
+District_Ilala,0.0009723874883801978
+Name.of.school_ARUSHA DAY,0.0009700650690071968
+Who.do.you.currently.live.with_Older sibling,0.000904117308315077
+Guardian.education_Secondary school,0.0008791142121108188
+District_Dodoma CC,0.0008650929488320105
+Name.of.school_KALOLENI,0.0007811238636726057
+District_Kinondoni MC,0.0007615674930875044
+Name.of.school_OLMOTONYI FOREST,0.0007515348774711374
+What.is.the.highest.level.of.education.of.the.person.s.you.live.with.select.highest_Don�?�?t know,0.0007164808174476965
+Name.of.school_BWIRU BOYS,0.0007053243421947143
+District_Mbeya DC,0.0006919263183084559
+Guardian.education_Don�?�?t know,0.0006373099890720711
+Region_Dar es Salaam,0.000635839236879273
+Guardian.education_Certificate/Diploma,0.0006126119687327871
+District_Magu,0.000607791913722711
+Guardian.education_Bachelor�?�?s degree or higher,0.0005857298714837718
+Father.education.level_No formal education,0.0005817983478010549
+Name.of.school_NYAKABUNGO,0.0005571409540186795
+Name.of.school_KISIMIRI,0.0005496247606252989
+District_Ilemela,0.0005436880481816714
+Name.of.school_CHAMWINO,0.0005369647648581835
+Name.of.school_BUTIMBA,0.0005324661892050261
+Name.of.school_MBEYA HIGH SCHOOL,0.0005303439907291612
+District_Magu DC,0.000517425506201693
+Who.holds.this.highest.level.of.education_Grandparent,0.0005044242145387235
+Name.of.school_NANJA,0.000503317305038082
+Name.of.school_MTONI,0.0004894455911032222
+Name.of.school_JANGWANI,0.00048524002404855233
+District_Monduli,0.00048447585899727213
+Name.of.school_HORONGO,0.0004827006036672781
+Name.of.school_CHIGONGWE,0.0004813321314454718
+How.many.meals.do.you.usually.eat.per.day.during.school.days_It varies day to day,0.0004646137241647563
+Name.of.school_SINDE,0.0004573561160892036
+Name.of.school_ELERAI,0.00044545792125424174
+Name.of.school_PUGU,0.0004390139036561423
+Which.mode.of.transport.do.you.often.use.to.get.to.school.Select.one_Motorcycle (Bodaboda),0.0004280279375185268
+District_Mbeya CC,0.00042014193759452536
+District_Ubungo MC,0.0004177847543794913
+Name.of.school_MAKIBA,0.0004009891514397364
+Who.provides.financial.support.for.your.schooling.needs.fees.uniform.materials_Scholarship or bursary,0.0003837165488430963
+Name.of.school_NYANGUGE,0.0003752731485248803
+What.is.the.highest.level.of.education.of.the.person.s.you.live.with.select.highest_No formal education,0.00036678938948235453
+Which.materials.do.you.have.at.home.to.support.your.studying.Select.all.that.apply.Non.of.the.above,0.0003656649390793685
+Name.of.school_MBABALA,0.0003534102426215959
+Name.of.school_MAKONGO JUU,0.00034262984939126094
+Name.of.school_MAGU,0.00034167069080936
+Name.of.school_KISASA,0.00029776445457443767
+Which.materials.do.you.have.at.home.to.support.your.studying.Select.all.that.apply.Exercise.books,0.0002928129264284722
+What.is.the.highest.level.of.education.of.the.person.s.you.live.with.select.highest_Not applicable,0.00025791313464885323
+Name.of.school_AZANIA BOYS,0.0002530609971947108
+Name.of.school_BUKANDWE,0.00024187223270787922
+District_Kyela,0.00023597182710986722
+"Do.you.receive.financial.support.for.your.school.needs.on.time_No, I usually don�?�?t receive support",0.000228074887398245
+Guardian.education_No formal education,0.00019037936184448698
+Name.of.school_IWALANJE,0.0001832639913035339
+Name.of.school_MATOSA,0.0001725823103300887
+Name.of.school_KITUMBA,0.00017084462287753833
+Name.of.school_BUNJU A,0.00016558313593395823
+Name.of.school_GOBA,0.0001603188792208301
+Name.of.school_MBEYA,0.00015534292913412507
+Name.of.school_TWIGA,0.00015221543531597574
+Name.of.school_CHIHANGA,0.0001403286178479728
+Who.provides.financial.support.for.your.schooling.needs.fees.uniform.materials_Both parent/guardian and myself,0.00013803260991518315
+Name.of.school_LUGEYE,0.00013370493157919454
+What.is.the.highest.level.of.education.of.the.person.s.you.live.with.select.highest_Bachelor degree or higher,0.00012644443527913535
+Name.of.school_HAZINA,0.0001153221792689142
+Name.of.school_KINZUDI,0.00011083833013782592
+Name.of.school_PAKUMBI,0.00010734144868296014
+Who.provides.financial.support.for.your.schooling.needs.fees.uniform.materials_I support myself,0.00010246111769375256
+Name.of.school_IHANGA,0.00010067438541447255
+Do.you.live.at.school.boarding.at.home.or.in.a.rented.room.near.school_Rented room near school,9.410950258653577e-05
+District_Ilemela MC,9.36527009633555e-05
+Name.of.school_TEULE,8.427042172716335e-05
+Name.of.school_SONGWE,8.051539277180653e-05
+Name.of.school_BUHUMBI,6.891293798230137e-05
+Name.of.school_HOMBOLO,6.728432337196057e-05
+Name.of.school_IGOMA,5.935273444877851e-05
+Name.of.school_KYELA,5.889703078863092e-05
+Name.of.school_KIJITONYAMA,5.4571027158095214e-05
+Name.of.school_HANDALI,5.224911279763665e-05
+Name.of.school_MTEMI CHILOLOMA,4.728401395588829e-05
+Name.of.school_BOKO,4.523937395177265e-05
+Who.do.you.currently.live.with_Others,3.98092405696717e-05
+Name.of.school_NDURUMA,3.4268774378393675e-05
+Name.of.school_LUKUNDO,2.589668860151281e-05
+Which.of.the.following.are.available.in.your.household.Select.all.that.apply.None.of.the.above,2.507451640969842e-05
+Name.of.school_NGONGA,2.0034574400544454e-05
+Name.of.school_UYOLE,1.872848935013248e-05
+Name.of.school_IHUMWA,5.473032611053993e-06
+Which.teaching.methods.does.your.mathematics.teacher.regularly.use.Online.tools.or.educational.software,0.0
+Which.teaching.methods.does.your.mathematics.teacher.regularly.use.Other,0.0
+Type.of.school_Public owned,0.0
+Does.your.school.or.teacher.offer.remedial.catch.up.or.revision.classes.specifically.for.mathematics_Yes,0.0
+If.yes.on.average.how.many.hours.per.week.do.you.attend.remedial.revision.sessions.hours.week,0.0
+Name.of.school_NZONDAHAKI,0.0

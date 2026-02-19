@@ -1,0 +1,14 @@
+Task type: regression
+Target: Math_Grade_Encoded
+Samples: 3002, Features: 177
+
+Model comparison:
+- LinearRegression: CV R2=1.0000±0.0000, Test R2=1.0000, RMSE=0.0000
+- LassoRegression: CV R2=0.9983±0.0000, Test R2=0.9983, RMSE=0.0503
+- RandomForest: CV R2=1.0000±0.0000, Test R2=1.0000, RMSE=0.0000
+- DecisionTree: CV R2=1.0000±0.0000, Test R2=1.0000, RMSE=0.0000
+- SVM: CV R2=0.8144±0.0053, Test R2=0.8792, RMSE=0.4302
+- XGBoost: CV R2=0.9999±0.0000, Test R2=1.0000, RMSE=0.0065
+
+Best model: LinearRegression (test r2=1.0000)
+
